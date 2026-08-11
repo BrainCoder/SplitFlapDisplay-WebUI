@@ -1,0 +1,122 @@
+.panel-card {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  background: #1b1d21;
+  border: 1px solid #2a2d33;
+  border-radius: 12px;
+  padding: 1.4rem;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.status-row {
+  justify-content: space-between;
+}
+
+.status-pill,
+.settle-pill {
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: #2a2d33;
+  color: #9aa0aa;
+}
+
+.status-connected {
+  background: #16341f;
+  color: #7ee08a;
+}
+
+.status-connecting {
+  background: #3a3315;
+  color: #e0c97e;
+}
+
+.status-error {
+  background: #3a1616;
+  color: #e07e7e;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field-label {
+  font-size: 0.75rem;
+  color: #8a8f99;
+}
+
+textarea,
+input[type='number'],
+input[type='text'] {
+  background: #101114;
+  border: 1px solid #33363d;
+  border-radius: 6px;
+  color: #f3e9d2;
+  font-family: 'Courier New', ui-monospace, monospace;
+  padding: 0.5rem 0.6rem;
+  resize: vertical;
+}
+
+input[type='range'] {
+  accent-color: #e0c97e;
+}
+
+.btn {
+  border: 1px solid #33363d;
+  background: #23262c;
+  color: #e5e7eb;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 120ms ease;
+}
+
+.btn:hover {
+  background: #2c2f36;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #2f5a3a;
+  border-color: #3c7249;
+}
+
+.btn-primary:hover {
+  background: #366943;
+}
+
+.btn-danger {
+  background: #5a2f2f;
+  border-color: #723c3c;
+}
+
+.btn-danger:hover {
+  background: #693636;
+}
+
+.btn-ghost {
+  background: transparent;
+}
+
+.btn-small {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+}

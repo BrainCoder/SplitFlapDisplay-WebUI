@@ -1,0 +1,19 @@
+.maintenance-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #8a8f99;
+}
+
+.action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+}
+
+.fault-list {
+  margin: 0;
+  font-family: 'Courier New', ui-monospace, monospace;
+  font-size: 0.85rem;
+  color: #e0a0a0;
+  word-break: break-word;
+}

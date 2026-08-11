@@ -1,0 +1,47 @@
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.slide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.slide-row {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.6rem;
+  border: 1px solid #2a2d33;
+  border-radius: 8px;
+}
+
+.slide-row.is-active {
+  border-color: #7ee08a;
+  background: rgba(126, 224, 138, 0.06);
+}
+
+.slide-row textarea {
+  flex: 1;
+  min-width: 0;
+}
+
+.slide-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: stretch;
+}
+
+.slide-controls input[type='number'] {
+  width: 3.4rem;
+}
+
+.slide-buttons {
+  display: flex;
+  gap: 0.3rem;
+}
